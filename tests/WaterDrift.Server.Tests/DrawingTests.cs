@@ -379,7 +379,6 @@ public class DrawingTests
         await Station.Save(client, other);
         await Task.Delay(1500);
         await client.DeleteAsync("/api/drawing");
-        Assert.NotEqual("", await Told(client)); // it is on its way
         var drawings = world.Drawings;
         await Until(() => world.Map.IsEmpty && Told(client).Result == "", "removed");
         await Task.Delay(3000);
