@@ -1,23 +1,33 @@
 # Änderungen
 
-## 0.2.0-beta.1
+## 0.2.0-beta.1 (30.12.2026)
 
 Erste Version auf GitHub, als Beta zum Erproben mit mehreren Einheiten.
+
+### Neu
 
 - **Updates:** Unter „Einstellungen“ steht, ob es eine neue Version gibt. Installiert wird nur auf Klick und nie während eines Einsatzes. Vorher werden die Daten gesichert, und startet die neue Version nicht, läuft die vorige weiter
 - Installieren mit [drohnen-programme](https://github.com/denni95112/drohnen-programme): alle vier Programme zur Auswahl
 - Pakete auch für gewöhnliche Linux-Rechner (x64)
+- „Über die App“ mit Autor, Kontakt und Lizenz, und dieses Changelog im Programm
 
-## 0.1.1
+## 0.1.1 (29.12.2026)
+
+### Geändert
 
 - Das Suchgebiet liegt in UAV-BOS auf einer eigenen Ebene „Gewässer-Drift“ und lässt sich dort mit einem Klick ausblenden. Kennt UAV-BOS die Ebene nicht, wird wie bisher gezeichnet
+
+### Behoben
+
 - Ist der Wind zu stark für die Suche, steht das jetzt da. Bisher stand dort „Der Akku reicht nicht“
 
 Weiterhin in Erprobung und noch nicht auf einem echten Raspberry Pi oder im Flug geprüft.
 
-## 0.1.0
+## 0.1.0 (25.12.2026)
 
 Erste Version für **Kanäle und Häfen, die Tideems von Papenburg bis Emden mit Leda und Jümme, den Dollard und die Emsmündung bis Borkum**. **Erprobung: nur eine erste Einschätzung, kein amtliches Suchgebiet.**
+
+### Neu
 
 - Stelle auf der Karte antippen, Uhrzeit und Art angeben: Das Programm zeigt, was zuerst und was danach abgesucht wird
 - Kanäle: bis zur nächsten Schleuse, mit dem Ufer, zu dem der Wind drückt, und Warnung vor Sog an Sielen und Schöpfwerken

@@ -18,8 +18,22 @@ Am einfachsten mit [drohnen-programme](https://github.com/denni95112/drohnen-pro
 
 Von Hand geht es auch: Paket unter „Releases“ laden, entpacken, `LIESMICH.txt` lesen. Danach im Browser `http://<Rechner>:5090` öffnen, ein Passwort festlegen und unter „Einstellungen“ Adresse und Key von UAV-BOS eintragen.
 
-## Ausprobieren
-Vorführung mit erfundenem Wind und erfundener Drohne: `dotnet run --project src/WaterDrift.Server -- --demo`, vorher einmal `npm ci && npm run build` in `web/`. Ein Tag wie `0.2.0-beta.1` baut auf GitHub die Pakete.
+## Für Entwickler
+.NET SDK 10 und Node ab 22.
+
+```sh
+cd web && npm ci && npm run build && cd ..          # Oberfläche nach src/WaterDrift.Server/wwwroot
+dotnet run --project src/WaterDrift.Server -- --demo    # Vorführung mit erfundenem Wind und erfundener Drohne: http://localhost:5090
+dotnet test                                         # Rechnung und Server mit nachgebautem UAV-BOS
+node tests/ui/ui.js                                 # Oberfläche im Browser prüfen (Playwright)
+cd web && npm run dev                               # Oberfläche mit sofortiger Aktualisierung
+```
+
+`src/WaterDrift.Server/Search.cs` hält die laufende Suche, gerechnet wird in `src/WaterDrift.Core` (Kanäle, Tide, offenes Wasser).
+
+**Neue Version:** Nummer in `Directory.Build.props` erhöhen, Abschnitt mit „Neu“, „Geändert“, „Behoben“ in `CHANGELOG.md` ergänzen (steht auch im Programm und im Release), dann `git tag 0.2.0-beta.2` und den Tag pushen. GitHub testet, baut die Pakete und legt das Release an, mit `-beta` im Namen als Vorabversion.
+
+**Keine echten Einsatzdaten einchecken** und keine in Fehlermeldungen schreiben: Positionen, Namen und Zugänge bleiben außerhalb.
 
 ## Aufbau
 | Ordner | Inhalt |

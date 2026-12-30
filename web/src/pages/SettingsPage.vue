@@ -2,6 +2,7 @@
 import { onMounted, reactive, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { get, post, put, type Settings } from '../api';
+import SiteFooter from '../components/SiteFooter.vue';
 import UpdateCard from '../components/UpdateCard.vue';
 import { session } from '../session';
 import { message } from '../text';
@@ -106,4 +107,5 @@ async function logout() {
         </template>
         <p class="hint">Gewässer-Drift {{ session.version }}. Gewässer: © OpenStreetMap-Mitwirkende, ODbL. Wasserstände, Strömungsvorhersage (CC BY 4.0) und Gezeitenstromatlas (dl-de/by-2-0, verändert): Bundesamt für Seeschifffahrt und Hydrographie. Wind: Deutscher Wetterdienst über Open-Meteo.</p>
     </main>
+    <SiteFooter />
 </template>
