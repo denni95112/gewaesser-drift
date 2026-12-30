@@ -53,7 +53,7 @@ Kein Strömungsmodell. Der Abschnitt zwischen zwei geschlossenen Bauwerken (Schl
 
 ### Tideems (Papenburg bis Emden)
 Der Punkt wandert auf der Flussachse.
-- **Kentern** aus dem Pegel vor Ort (PEGELONLINE), voraus aus der Wasserstandsvorhersage des BSH.
+- **Kentern** aus der Wasserstandsvorhersage des BSH.
 - **Geschwindigkeit je Flusskilometer** aus der Literatur, mit gemessener Form über die Tide: langsamer Anstieg zu gleichmäßiger Ebbe, frühe Flutspitze, die abklingt. **Keine Sinuskurve**, die liegt nach drei Stunden in jedem zehnten Fall über 7 km daneben.
 - **Oberfläche ist schneller als das Tiefenmittel:** Ebbe Faktor 1,4 bis 1,5, Flut etwa 1,0. Beruht auf einer einzigen Messung (Jemgum, 19 Stunden) und muss an einer zweiten bestätigt werden.
 - Schalter **„Emssperrwerk zu“**, auch bei Schiffsüberführungen der Meyer Werft. Dann gilt die Tabelle oberhalb von Gandersum nicht.
@@ -81,10 +81,9 @@ Ein Suchgebiet lockt weit hinaus. Darum gilt:
 | Zweck | Mit Internet | Ohne Internet |
 |---|---|---|
 | Strömung See, Emsmündung, Dollard | BSH, Gebiet „ofi“: 0,9 km, alle 15 min, 3 Tage voraus, zweimal täglich, rund 6 MB | letzte Vorhersage, Gezeitenstromatlas (0,3 MB) |
-| Wasserstand, Kentern | PEGELONLINE (jede Minute), BSH-Vorhersage 6 Tage voraus | gespeicherte Vorhersage |
-| Kontrolle | Strömungsmessung Eemshaven (alle 10 min) | – |
-| Wind | Open-Meteo, dazu Messwerte Emden, Knock, Terborg | letzter Wert, eigene Eingabe |
+| Wasserstand, Kentern | BSH-Vorhersage, 6 Tage voraus | gespeicherte Vorhersage |
+| Wind | Open-Meteo | letzter Wert, eigene Eingabe |
 | Kanalnetz | – | OpenStreetMap, Bauwerke und Breiten von Hand geprüft |
 | Drohnenposition | UAV-BOS | Eingabe von Hand |
 
-Alle Quellen sind frei und ohne Anmeldung. **Nicht benutzt:** Meeresströmung von Open-Meteo (im Dollard und bei Borkum unbrauchbar) und das BSH-Gitter östlich von Emden.
+Alle Quellen sind frei und ohne Anmeldung. **Nicht benutzt:** Meeresströmung von Open-Meteo (im Dollard und bei Borkum unbrauchbar) und das BSH-Gitter östlich von Emden. Messwerte von PEGELONLINE und die Strömungsmessung Eemshaven dienten nur zum Prüfen der Rechnung, das Programm selbst fragt sie nicht ab.
