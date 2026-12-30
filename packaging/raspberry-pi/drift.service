@@ -1,0 +1,24 @@
+[Unit]
+Description=Gewässer-Drift
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=notify
+User=drift
+Group=drift
+ExecStart=/opt/drift/Drift --data=/var/lib/drift
+# Anderer Port: Urls=http://*:8080 in /etc/default/drift
+EnvironmentFile=-/etc/default/drift
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/var/lib/drift
+
+[Install]
+WantedBy=multi-user.target

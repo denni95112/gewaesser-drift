@@ -1,0 +1,21 @@
+Gewässer-Drift für den Raspberry Pi (4 oder 5, 64-Bit)
+====================================================================
+
+Erprobung. Nur eine erste Einschätzung, kein amtliches Suchgebiet.
+Das Suchgebiet von Leitstelle oder Seenotleitung gilt immer vor diesem.
+
+Einrichten (Raspberry Pi OS 64-Bit, Debian 12 oder neuer)
+    tar xzf drift-*-linux-arm64.tar.gz
+    cd drift-*-linux-arm64
+    sudo ./install.sh
+
+Danach im Browser die angezeigte Adresse öffnen, ein Passwort festlegen und unter "Einstellungen"
+die Adresse und den Key von UAV-BOS eintragen. Das Programm startet ab jetzt mit dem Pi.
+
+Aktualisieren: neue Version entpacken und dort noch einmal sudo ./install.sh. Einstellungen und Suchen bleiben.
+Entfernen:     sudo ./install.sh --remove
+Protokoll:     sudo journalctl -u drift -n 50
+Sichern:       sudo systemctl stop drift, dann /var/lib/drift kopieren. Der Ordner enthält den Key von UAV-BOS.
+Zurückspielen: den Ordner nach /var/lib/drift kopieren, dann noch einmal sudo ./install.sh
+Anderer Port:  Urls=http://*:8080 in /etc/default/drift, dann sudo systemctl restart drift
+Vorführung:    ./Drift --demo --urls=http://*:5091 rechnet mit erfundenem Wind und erfundener Drohne.

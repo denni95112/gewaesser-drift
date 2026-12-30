@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../FlightTime.Core/FlightTime.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WaterDrift.Core.Tests" />
+  </ItemGroup>
+  <!-- Canals of East Frisia, made by tools/gewaesser -->
+  <ItemGroup>
+    <EmbeddedResource Include="gewaesser.json" LogicalName="gewaesser.json" />
+    <EmbeddedResource Include="gezeitenstrom.bin.gz" LogicalName="gezeitenstrom.bin.gz" />
+    <EmbeddedResource Include="kueste.json" LogicalName="kueste.json" />
+  </ItemGroup>
+</Project>

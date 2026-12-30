@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlightTime.Core/FlightTime.Core.csproj" />
+    <Project Path="src/WaterDrift.Core/WaterDrift.Core.csproj" />
+    <Project Path="src/WaterDrift.Server/WaterDrift.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WaterDrift.Core.Tests/WaterDrift.Core.Tests.csproj" />
+    <Project Path="tests/WaterDrift.Server.Tests/WaterDrift.Server.Tests.csproj" />
+  </Folder>
+</Solution>
