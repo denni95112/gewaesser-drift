@@ -1,11 +1,11 @@
 > [!WARNING]
 > **Beta: noch nicht für den Einsatz gedacht.** Bitte testet das Programm bei Diensten und Übungen. Es gibt keine Garantie, dass es fehlerfrei läuft oder dass die Zahlen stimmen.
 >
-> **Das Programm ist aktuell nur für Ostfriesland und die Nordsee gemacht.** An anderen Gewässern hilft es nicht.
+> **Das Programm ist aktuell nur für Ostfriesland und die Nordsee gemacht.** An der Nordsee rechnet es bisher nur den Dollard und die Emsmündung bis Borkum. An anderen Gewässern hilft es nicht.
 
 # Gewässer-Drift
 
-Suchhilfe für die Drohnengruppe: Wo treibt eine Person oder ein Gegenstand jetzt, und wo sucht die Drohne zuerst? Für die Kanäle in Ostfriesland, die Ems, den Dollard und die Nordseeküste.
+Suchhilfe für die Drohnengruppe: Wo treibt eine Person oder ein Gegenstand jetzt, und wo sucht die Drohne zuerst? Für die Kanäle in Ostfriesland, die Ems, den Dollard und die Emsmündung bis Borkum.
 
 **Beta, in Erprobung.** An einer echten Drift ist noch nichts geprüft. Kanäle, Häfen, Tideems mit Leda und Jümme, Dollard und Emsmündung rechnen. Die übrige Küste fehlt noch, dort nennt das Programm nur Leitstelle und Seenotleitung.
 

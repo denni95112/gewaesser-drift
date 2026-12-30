@@ -19,10 +19,13 @@ Auf dem Raspberry Pi die Datei mit linux-arm64 im Namen, auf einem PC die mit li
 Danach im Browser die angezeigte Adresse öffnen, ein Passwort festlegen und unter "Einstellungen"
 die Adresse und den Key von UAV-BOS eintragen. Das Programm startet ab jetzt mit dem Rechner.
 
-Aktualisieren: neue Version entpacken und dort noch einmal sudo ./install.sh. Einstellungen und Suchen bleiben.
+Aktualisieren: zuerst die alten Dateien löschen (rm -rf drift-*-linux-*), dann die neue Version laden, entpacken
+               und dort noch einmal sudo ./install.sh. Einstellungen und Daten bleiben.
 Entfernen:     sudo ./install.sh --remove
 Protokoll:     sudo journalctl -u drift -n 50
-Sichern:       sudo systemctl stop drift, dann /var/lib/drift kopieren. Der Ordner enthält den Key von UAV-BOS.
-Zurückspielen: den Ordner nach /var/lib/drift kopieren, dann noch einmal sudo ./install.sh
+Sichern:       sudo systemctl stop drift, /var/lib/drift kopieren, danach sudo systemctl start drift.
+               Der Ordner enthält den Key von UAV-BOS.
+Zurückspielen: zuerst sudo systemctl stop drift, sonst überschreibt das laufende Programm die Sicherung.
+               Alles in /var/lib/drift löschen, die Sicherung hineinkopieren, dann noch einmal sudo ./install.sh
 Anderer Port:  Urls=http://*:8080 in /etc/default/drift, dann sudo systemctl restart drift
 Vorführung:    ./Drift --demo --urls=http://*:5091 rechnet mit erfundenem Wind und erfundener Drohne.

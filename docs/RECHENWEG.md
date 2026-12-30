@@ -11,7 +11,7 @@ Zahlen und Quellen stehen in den [Grundlagen](GRUNDLAGEN.md).
 | **Kanäle, Häfen** | Abschnitt zwischen zwei Schleusen komplett abfliegen. Ein Bild aus 50 m Höhe ist breiter als der Kanal | Abschnitt, Reihenfolge, Flugzeit, zuerst abzusuchendes Ufer |
 | **Tideems** Papenburg bis Emden | Die Rechnung hilft hier am meisten: schmal, gut 3 km Drift pro Stunde, und kein amtliches Werkzeug gefunden | Flussstrecke mit Uhrzeit, Kenterpunkt |
 | **Dollard, Emsmündung** | Mit Vorhersage steigt die Chance in der ersten Stunde etwa auf das Dreifache. Nach zwei Stunden ist das Gebiet zu groß für eine Drohne | Gebiet mit Uhrzeit, danach Uferabschnitte und Übergabe |
-| **Nordseeküste** | Zuständig ist MRCC Bremen | Nur erste Einschätzung und Übergabetext |
+| **Nordseeküste** | Zuständig ist MRCC Bremen | Noch keine Rechnung, nur Leitstelle und Seenotleitung |
 
 **So groß ist die Chance höchstens, dass eine Akkuladung der M30T die Stelle überfliegt** (0,41 km², gerechnet, ohne übersehene Personen):
 
@@ -66,7 +66,7 @@ Der Punkt wandert auf der Flussachse.
 - Für die Watten im südlichen Dollard gibt es keine einzige Messung. Das steht so auf der Seite.
 
 ### Nordseeküste
-Wie Emsmündung, dazu der windgetriebene Strom nördlich der Inseln (etwa 2,7 % des Windes, 20 bis 25° nach rechts). Bei Sturmflut gesperrt.
+**Noch nicht gebaut.** Geplant: wie Emsmündung, dazu der windgetriebene Strom nördlich der Inseln (etwa 2,7 % des Windes, 20 bis 25° nach rechts). Bei Sturmflut gesperrt.
 
 ### Reichweite und Startplätze (gilt überall)
 Ein Suchgebiet lockt weit hinaus. Darum gilt:
